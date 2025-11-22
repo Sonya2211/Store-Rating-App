@@ -1,87 +1,87 @@
-🏬 Store Rating App
-
-A full-stack web application that allows users to submit ratings for stores registered on the platform.
-
-⚙️ Tech Stack
-
-Frontend: React.js 
-
-Backend: Express.js (Node.js) 
-
-Database: MySQL 
-
-🔑 User Roles & Access
 
 
-System Administrator 
+# 🏬 Store Rating App
 
-Can add new stores, normal users, and admin users.
+A full-stack web application that allows users to discover stores and submit 1–5 star ratings. The system supports multiple user roles with dedicated dashboards and permissions.
 
-Has access to a dashboard displaying the total number of users, stores, and submitted ratings.
+---
 
-Can view a list of users and stores and apply filters based on Name, Email, Address, and Role.
+## ⚙️ Tech Stack
 
-Can log out from the system.
+**Frontend:** React.js
+**Backend:** Node.js (Express.js)
+**Database:** MySQL
 
+---
 
-Normal User 
+# 🔑 User Roles & Access
 
-Can sign up and log in to the platform.
+---
 
-Can view a list of all registered stores.
+## 🛠️ **System Administrator**
 
-Can search for stores by Name and Address.
+* Add new stores, normal users, and admin users
+* Access dashboard showing total users, stores, and submitted ratings
+* View and filter users/stores (Name, Email, Address, Role)
+* Manage all data across the platform
+* Logout functionality
 
-Can submit ratings (between 1 to 5) for individual stores.
+---
 
+## 👤 **Normal User**
 
-Can update their password and modify their submitted rating after logging in.
+* Sign up and log in
+* View all registered stores
+* Search stores by **Name** or **Address**
+* Submit ratings (1–5 stars)
+* Update their password
+* Edit/update their previous rating
+* Logout functionality
 
+👉 *Normal users can start immediately by signing up.*
 
-Can log out from the system.
+---
 
-👉 Just sign up to use as a normal user.
+## 🏪 **Store Owner**
 
+* Log in and update password
+* Access a dashboard showing:
 
-Store Owner 
+  * List of users who rated their store
+  * Average rating of their store
+* Logout functionality
 
-Can log in to the platform and update their password.
+---
 
-The dashboard allows them to view a list of users who have submitted ratings for their store and see the average rating of their store.
+# 📋 Features
 
-Can log out from the system.
+* 🔐 **Single Login System** with role-based dashboards
+* 🏘️ **Store Listing** with Name, Address, and Overall Rating
+* ⭐ **Rating System**: Users can add & update ratings
+* 🧑‍💼 **Admin Management** of Users, Stores, and Roles
+* ✔️ **Strong Form Validations** for Name, Email, Password, and Address
+* 📊 **Dynamic UI** with filtering, sorting, and clean dashboards
 
-📋 Features
+---
 
+# 🛠️ Setup Instructions
 
-Single Login System with different dashboards based on roles.
+## 📦 Backend
 
-
-Store listings display the Store Name, Address, and Overall Rating.
-
-
-Rating system: Users can submit and update their ratings.
-
-
-Admin can manage all users, stores, and roles.
-
-
-Form Validations: Includes strict rules for Name, Address, Password, and Email.
-
-🛠️ Setup Instructions
-
-# Backend
-
+```bash
 cd server
-
 npm install
-
 npm start
+```
 
-# Frontend
+---
 
+## 💻 Frontend
+
+```bash
 cd client
-
 npm install
-
 npm run dev
+```
+
+
